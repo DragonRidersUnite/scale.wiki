@@ -7,7 +7,7 @@ List of changes throughout the releases of Scale!
 * feat(dragon_test)!: update to v0.2 - new structure for tests + `#assert.includes?`
 * feat(input): secondary methods
 * feat(menu): mobile support for options
-* feat(mobile): swipe tracking + `#up?`, #down?`, `#right?`, `#left?` methods
+* feat(mobile): swipe tracking + `#up?`, `#down?`, `#right?`, `#left?` methods
 * feat(sound): music helpers & setting
 * feat(util): `#center_of`
 * feat(util): `#mobile?` & simulation toggle with <kbd>M</kbd>
